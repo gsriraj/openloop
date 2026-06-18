@@ -548,7 +548,7 @@ dependencies = [
  "anyhow",
  "clap",
  "colored",
- "crossterm 0.28.1",
+ "crossterm 0.29.0",
  "inquire",
  "ratatui",
  "serde",
